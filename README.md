@@ -14,12 +14,12 @@ x install excel-mcp-server
 
 ## Code insight
 
-Total: **188,627** lines of code across **375** files in the top 5 languages.
+Total: **189,455** lines of code across **375** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 128,820 | 0 | 0 | 6 |
-| Python | 59,394 | 421 | 9,856 | 366 |
+| Json | 129,509 | 0 | 0 | 6 |
+| Python | 59,533 | 424 | 9,870 | 366 |
 | Html | 299 | 0 | 11 | 1 |
 | Toml | 90 | 1 | 9 | 1 |
 | Dockerfile | 11 | 0 | 4 | 1 |
@@ -32,37 +32,37 @@ Total: **188,627** lines of code across **375** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.3.7` (2026-11-26)
-- **Last commit**: 2026-11-26
+- **Latest**: `v2.3.8` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,390 · **Forks**: 498 · **Open issues**: 94 · **Contributors**: 14
+- **Stars**: 4,392 · **Forks**: 499 · **Open issues**: 94 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 141 · **Open PRs**: 2 · **Closed issues**: 93 · **Open issues**: 1 · **Commits**: 245
+- **Releases**: 34 · **Merged PRs**: 146 · **Open PRs**: 0 · **Closed issues**: 94 · **Open issues**: 0 · **Commits**: 250
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 14 | 37 | 2 | 7 | 1 | 48 |
-| last60d | 2026-10-01 | 22 | 98 | 2 | 12 | 1 | 191 |
-| 90d | 2026-09-01 | 25 | 103 | 2 | 16 | 1 | 199 |
-| last180d | 2026-06-03 | 25 | 103 | 2 | 22 | 1 | 199 |
-| 360d | 2025-12-05 | 26 | 105 | 2 | 35 | 1 | 202 |
-| last720d | 2024-12-10 | 33 | 141 | 2 | 93 | 1 | 245 |
+| 30d | 2026-11-01 | 12 | 42 | 0 | 8 | 0 | 53 |
+| last60d | 2026-10-02 | 23 | 103 | 0 | 13 | 0 | 196 |
+| 90d | 2026-09-02 | 26 | 108 | 0 | 17 | 0 | 204 |
+| last180d | 2026-06-04 | 26 | 108 | 0 | 23 | 0 | 204 |
+| 360d | 2025-12-06 | 27 | 110 | 0 | 36 | 0 | 207 |
+| last720d | 2024-12-11 | 34 | 146 | 0 | 94 | 0 | 250 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [excel-mcp-server-2.3.7.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.7/excel-mcp-server-2.3.7.mcpb) | 645.2 KiB | `other` |
-| [excel-mcp-server.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.7/excel-mcp-server.mcpb) | 645.2 KiB | `other` |
-| [excel_mcp_server-2.3.7-py3-none-any.whl](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.7/excel_mcp_server-2.3.7-py3-none-any.whl) | 521.3 KiB | `other` |
-| [excel_mcp_server-2.3.7.tar.gz](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.7/excel_mcp_server-2.3.7.tar.gz) | 421.2 KiB | `native/unknown` |
+| [excel-mcp-server-2.3.8.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel-mcp-server-2.3.8.mcpb) | 646.5 KiB | `other` |
+| [excel-mcp-server.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel-mcp-server.mcpb) | 646.5 KiB | `other` |
+| [excel_mcp_server-2.3.8-py3-none-any.whl](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel_mcp_server-2.3.8-py3-none-any.whl) | 522.1 KiB | `other` |
+| [excel_mcp_server-2.3.8.tar.gz](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel_mcp_server-2.3.8.tar.gz) | 422.0 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for excel-mcp-server lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:10:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:59:53Z._
