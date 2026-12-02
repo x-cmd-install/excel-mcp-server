@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.3.8"
   latestRelease: "v2.3.8"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:59:44Z
+  collectedAt: 2026-12-02T21:47:30Z
 timeline:
   created: 2025-02-12
   lastCommit: 2026-12-01
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-01
   lastPrerelease: 
 popularity:
-  star: 4392
+  star: 4394
   watcher: 23
-  fork: 499
+  fork: 498
   release: 34
   contributor: 14
   pullRequest: 191
@@ -28,15 +28,15 @@ language:
 totalBytes: 2637448
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 12
-    mergedPR: 42
+    mergedPR: 40
     openPR: 0
     closedIssue: 8
     openIssue: 0
     commit: 53
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 23
     mergedPR: 103
     openPR: 0
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 196
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 26
     mergedPR: 108
     openPR: 0
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 204
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 26
     mergedPR: 108
     openPR: 0
@@ -60,7 +60,7 @@ recent:
     openIssue: 0
     commit: 204
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 27
     mergedPR: 110
     openPR: 0
@@ -68,7 +68,7 @@ recent:
     openIssue: 0
     commit: 207
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 34
     mergedPR: 146
     openPR: 0
@@ -84,7 +84,7 @@ total:
   commit: 250
 ---
 path: /home/runner/.x-repo/github.com/haris-musa/excel-mcp-server
-collectedAt: 2026-12-01T16:59:46Z
+collectedAt: 2026-12-02T21:47:31Z
 loc:
   Json:
     code: 129509
@@ -134,4 +134,4 @@ total:
 ---
 
 ---
-{"id":464371854,"author":{"login":"haris-musa","id":79357181,"node_id":"MDQ6VXNlcjc5MzU3MTgx","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDON4OD8c4brcCO","tag_name":"v2.3.8","target_commitish":"5e144247e911fc242254559619e1bfce81d0ea58","name":"v2.3.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T06:35:41Z","updated_at":"2026-12-01T06:36:27Z","published_at":"2026-12-01T06:35:50Z","assets":[{"id":816122035,"node_id":"RA_kwDON4OD8c4wpQiz","name":"excel-mcp-server-2.3.8.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":662017,"digest":"sha256:30d4a6cf69d60840fcbdb9ff84d8dfbe9366e03e76fedf49afe1d4ed3e791260","download_count":1,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:27Z"},{"id":816122034,"node_id":"RA_kwDON4OD8c4wpQiy","name":"excel-mcp-server.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":662017,"digest":"sha256:30d4a6cf69d60840fcbdb9ff84d8dfbe9366e03e76fedf49afe1d4ed3e791260","download_count":6,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:26Z"},{"id":816122032,"node_id":"RA_kwDON4OD8c4wpQiw","name":"excel_mcp_server-2.3.8-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":534647,"digest":"sha256:081ec78d400667f61ed6db2111fe0c8f627e55ee8b229d9db48b79b0e17ca277","download_count":2,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:26Z"},{"id":816122041,"node_id":"RA_kwDON4OD8c4wpQi5","name":"excel_mcp_server-2.3.8.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":432095,"digest":"sha256:1bcdc549be63e4c8f2d09df164ac858b216835feef2c5bfb77e621b9bbabb6c8","download_count":2,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:27Z"}],"body":"\n### Fixed\n\n- `export_csv` with `formatted` shows a cell in an elapsed-time format such as `[h]:mm` as Excel\n  does. The cell was read as a duration in seconds and those seconds were formatted as days, so\n  36 hours came out as `3110400:00`, and a total of more than about 34 days failed with\n  \"Unexpected error in export_csv\".\n- `export_csv` with `formatted` writes a number that its format cannot show, such as a negative\n  date or time, the way Excel's own Save As CSV does (255 `#` characters) instead of failing with\n  \"Unexpected error in export_csv\".\n- `TEXT` and formatted output handle elapsed-time formats as Excel does: `[h]` alone counts\n  negative and very large hours; `[s].0` refuses a negative value; two elapsed units, or one with\n  AM/PM or after a larger time unit, give `#VALUE!`. An elapsed unit after a date part or before\n  a larger unit, where Excel shows inconsistent numbers, is left uncalculated rather than guessed.\n- `TEXT` reads `m` after seconds as minutes, as Excel does, when no minute came before it\n  (`s mm` is seconds and minutes, not seconds and month).\n- `create_pivot_table` on a column with a negative duration or date no longer writes a file that\n  Excel refuses to open: the value is cached as a number, and its subtotal caption is the one\n  Excel gives it.\n\n"}
+{"id":464371854,"author":{"login":"haris-musa","id":79357181,"node_id":"MDQ6VXNlcjc5MzU3MTgx","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDON4OD8c4brcCO","tag_name":"v2.3.8","target_commitish":"5e144247e911fc242254559619e1bfce81d0ea58","name":"v2.3.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T06:35:41Z","updated_at":"2026-12-01T06:36:27Z","published_at":"2026-12-01T06:35:50Z","assets":[{"id":816122035,"node_id":"RA_kwDON4OD8c4wpQiz","name":"excel-mcp-server-2.3.8.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":662017,"digest":"sha256:30d4a6cf69d60840fcbdb9ff84d8dfbe9366e03e76fedf49afe1d4ed3e791260","download_count":5,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:27Z"},{"id":816122034,"node_id":"RA_kwDON4OD8c4wpQiy","name":"excel-mcp-server.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":662017,"digest":"sha256:30d4a6cf69d60840fcbdb9ff84d8dfbe9366e03e76fedf49afe1d4ed3e791260","download_count":24,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:26Z"},{"id":816122032,"node_id":"RA_kwDON4OD8c4wpQiw","name":"excel_mcp_server-2.3.8-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":534647,"digest":"sha256:081ec78d400667f61ed6db2111fe0c8f627e55ee8b229d9db48b79b0e17ca277","download_count":3,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:26Z"},{"id":816122041,"node_id":"RA_kwDON4OD8c4wpQi5","name":"excel_mcp_server-2.3.8.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":432095,"digest":"sha256:1bcdc549be63e4c8f2d09df164ac858b216835feef2c5bfb77e621b9bbabb6c8","download_count":3,"created_at":"2026-12-01T06:36:26Z","updated_at":"2026-12-01T06:36:27Z"}],"body":"\n### Fixed\n\n- `export_csv` with `formatted` shows a cell in an elapsed-time format such as `[h]:mm` as Excel\n  does. The cell was read as a duration in seconds and those seconds were formatted as days, so\n  36 hours came out as `3110400:00`, and a total of more than about 34 days failed with\n  \"Unexpected error in export_csv\".\n- `export_csv` with `formatted` writes a number that its format cannot show, such as a negative\n  date or time, the way Excel's own Save As CSV does (255 `#` characters) instead of failing with\n  \"Unexpected error in export_csv\".\n- `TEXT` and formatted output handle elapsed-time formats as Excel does: `[h]` alone counts\n  negative and very large hours; `[s].0` refuses a negative value; two elapsed units, or one with\n  AM/PM or after a larger time unit, give `#VALUE!`. An elapsed unit after a date part or before\n  a larger unit, where Excel shows inconsistent numbers, is left uncalculated rather than guessed.\n- `TEXT` reads `m` after seconds as minutes, as Excel does, when no minute came before it\n  (`s mm` is seconds and minutes, not seconds and month).\n- `create_pivot_table` on a column with a negative duration or date no longer writes a file that\n  Excel refuses to open: the value is cached as a number, and its subtotal caption is the one\n  Excel gives it.\n\n"}

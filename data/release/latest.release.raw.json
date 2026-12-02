@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 662017,
       "digest": "sha256:30d4a6cf69d60840fcbdb9ff84d8dfbe9366e03e76fedf49afe1d4ed3e791260",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-01T06:36:26Z",
       "updated_at": "2026-12-01T06:36:27Z",
       "browser_download_url": "https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel-mcp-server-2.3.8.mcpb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 662017,
       "digest": "sha256:30d4a6cf69d60840fcbdb9ff84d8dfbe9366e03e76fedf49afe1d4ed3e791260",
-      "download_count": 6,
+      "download_count": 24,
       "created_at": "2026-12-01T06:36:26Z",
       "updated_at": "2026-12-01T06:36:26Z",
       "browser_download_url": "https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel-mcp-server.mcpb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 534647,
       "digest": "sha256:081ec78d400667f61ed6db2111fe0c8f627e55ee8b229d9db48b79b0e17ca277",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-01T06:36:26Z",
       "updated_at": "2026-12-01T06:36:26Z",
       "browser_download_url": "https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel_mcp_server-2.3.8-py3-none-any.whl"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 432095,
       "digest": "sha256:1bcdc549be63e4c8f2d09df164ac858b216835feef2c5bfb77e621b9bbabb6c8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-01T06:36:26Z",
       "updated_at": "2026-12-01T06:36:27Z",
       "browser_download_url": "https://github.com/haris-musa/excel-mcp-server/releases/download/v2.3.8/excel_mcp_server-2.3.8.tar.gz"
