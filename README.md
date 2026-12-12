@@ -14,12 +14,12 @@ x install excel-mcp-server
 
 ## Code insight
 
-Total: **190,373** lines of code across **379** files in the top 5 languages.
+Total: **190,397** lines of code across **379** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 129,707 | 0 | 0 | 6 |
-| Python | 60,253 | 443 | 10,011 | 370 |
+| Python | 60,277 | 446 | 10,016 | 370 |
 | Html | 299 | 0 | 11 | 1 |
 | Toml | 90 | 1 | 9 | 1 |
 | Dockerfile | 11 | 0 | 4 | 1 |
@@ -33,27 +33,27 @@ Total: **190,373** lines of code across **379** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.5.2` (2026-12-11)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,418 · **Forks**: 506 · **Open issues**: 99 · **Contributors**: 16
+- **Stars**: 4,419 · **Forks**: 508 · **Open issues**: 99 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 163 · **Open PRs**: 0 · **Closed issues**: 99 · **Open issues**: 0 · **Commits**: 269
+- **Releases**: 40 · **Merged PRs**: 164 · **Open PRs**: 1 · **Closed issues**: 99 · **Open issues**: 0 · **Commits**: 270
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 14 | 45 | 0 | 13 | 0 | 51 |
-| last60d | 2026-10-12 | 27 | 86 | 0 | 18 | 0 | 117 |
-| 90d | 2026-09-12 | 32 | 125 | 0 | 19 | 0 | 223 |
-| last180d | 2026-06-14 | 32 | 125 | 0 | 28 | 0 | 223 |
-| 360d | 2025-12-16 | 33 | 127 | 0 | 41 | 0 | 226 |
-| last720d | 2024-12-21 | 40 | 163 | 0 | 99 | 0 | 269 |
+| 30d | 2026-11-12 | 14 | 46 | 1 | 13 | 0 | 52 |
+| last60d | 2026-10-13 | 27 | 87 | 1 | 18 | 0 | 118 |
+| 90d | 2026-09-13 | 32 | 126 | 1 | 19 | 0 | 224 |
+| last180d | 2026-06-15 | 32 | 126 | 1 | 28 | 0 | 224 |
+| 360d | 2025-12-17 | 33 | 128 | 1 | 41 | 0 | 227 |
+| last720d | 2024-12-22 | 40 | 164 | 1 | 99 | 0 | 270 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for excel-mcp-server lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:16:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:27Z._
