@@ -33,27 +33,27 @@ Total: **190,502** lines of code across **379** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.5.4` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,420 · **Forks**: 509 · **Open issues**: 98 · **Contributors**: 18
+- **Stars**: 4,426 · **Forks**: 508 · **Open issues**: 99 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 169 · **Open PRs**: 0 · **Closed issues**: 98 · **Open issues**: 0 · **Commits**: 275
+- **Releases**: 42 · **Merged PRs**: 171 · **Open PRs**: 0 · **Closed issues**: 99 · **Open issues**: 0 · **Commits**: 277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 16 | 49 | 0 | 11 | 0 | 45 |
-| last60d | 2026-10-15 | 29 | 92 | 0 | 14 | 0 | 97 |
-| 90d | 2026-09-15 | 34 | 131 | 0 | 18 | 0 | 229 |
-| last180d | 2026-06-17 | 34 | 131 | 0 | 27 | 0 | 229 |
-| 360d | 2025-12-19 | 35 | 133 | 0 | 40 | 0 | 231 |
-| last720d | 2024-12-24 | 42 | 169 | 0 | 98 | 0 | 275 |
+| 30d | 2026-11-15 | 16 | 48 | 0 | 12 | 0 | 47 |
+| last60d | 2026-10-16 | 29 | 88 | 0 | 14 | 0 | 99 |
+| 90d | 2026-09-16 | 34 | 133 | 0 | 19 | 0 | 231 |
+| last180d | 2026-06-18 | 34 | 133 | 0 | 28 | 0 | 231 |
+| 360d | 2025-12-20 | 35 | 135 | 0 | 41 | 0 | 233 |
+| last720d | 2024-12-25 | 42 | 171 | 0 | 99 | 0 | 277 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for excel-mcp-server lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:01:29Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:14:13Z._
