@@ -38,22 +38,22 @@ Total: **191,501** lines of code across **382** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,430 · **Forks**: 513 · **Open issues**: 113 · **Contributors**: 22
+- **Stars**: 4,432 · **Forks**: 514 · **Open issues**: 113 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 188 · **Open PRs**: 3 · **Closed issues**: 110 · **Open issues**: 3 · **Commits**: 296
+- **Releases**: 44 · **Merged PRs**: 188 · **Open PRs**: 4 · **Closed issues**: 110 · **Open issues**: 3 · **Commits**: 296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 16 | 59 | 3 | 21 | 3 | 51 |
-| last60d | 2026-10-21 | 27 | 92 | 3 | 25 | 3 | 112 |
-| 90d | 2026-09-21 | 36 | 150 | 3 | 30 | 3 | 250 |
-| last180d | 2026-06-23 | 36 | 150 | 3 | 39 | 3 | 250 |
-| 360d | 2025-12-25 | 37 | 151 | 3 | 52 | 3 | 252 |
-| last720d | 2024-12-30 | 44 | 188 | 3 | 110 | 3 | 296 |
+| 30d | 2026-11-21 | 15 | 59 | 4 | 21 | 3 | 51 |
+| last60d | 2026-10-22 | 26 | 92 | 4 | 25 | 3 | 112 |
+| 90d | 2026-09-22 | 36 | 150 | 4 | 30 | 3 | 250 |
+| last180d | 2026-06-24 | 36 | 150 | 4 | 39 | 3 | 250 |
+| 360d | 2025-12-26 | 37 | 151 | 4 | 52 | 3 | 252 |
+| last720d | 2024-12-31 | 44 | 188 | 4 | 110 | 3 | 296 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for excel-mcp-server lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:55:05Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:28:31Z._
