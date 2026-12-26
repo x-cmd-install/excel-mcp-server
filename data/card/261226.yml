@@ -1,0 +1,136 @@
+about:
+  description: "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required."
+  license: MIT
+  homepage: https://excelmcpserver.com
+  head: 35a85dc
+  archived: false
+  latestVersion: "v2.5.8"
+  latestRelease: "v2.5.8"
+  latestPrerelease: ""
+  collectedAt: 2026-12-26T05:46:54Z
+timeline:
+  created: 2025-02-12
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-21
+  lastPrerelease: 
+popularity:
+  star: 4441
+  watcher: 24
+  fork: 525
+  release: 46
+  contributor: 31
+  pullRequest: 267
+  issue: 118
+language:
+  Python: 2857567
+  Dockerfile: 414
+totalBytes: 2857981
+recent:
+  last30d:
+    since: 2026-11-26
+    release: 14
+    mergedPR: 76
+    openPR: 3
+    closedIssue: 25
+    openIssue: 1
+    commit: 81
+  last60d:
+    since: 2026-10-27
+    release: 28
+    mergedPR: 119
+    openPR: 3
+    closedIssue: 32
+    openIssue: 1
+    commit: 142
+  last90d:
+    since: 2026-09-27
+    release: 38
+    mergedPR: 179
+    openPR: 3
+    closedIssue: 37
+    openIssue: 1
+    commit: 280
+  last180d:
+    since: 2026-06-29
+    release: 38
+    mergedPR: 179
+    openPR: 3
+    closedIssue: 46
+    openIssue: 1
+    commit: 280
+  last360d:
+    since: 2025-12-31
+    release: 39
+    mergedPR: 180
+    openPR: 3
+    closedIssue: 59
+    openIssue: 1
+    commit: 282
+  last720d:
+    since: 2025-01-05
+    release: 46
+    mergedPR: 217
+    openPR: 3
+    closedIssue: 117
+    openIssue: 1
+    commit: 326
+total:
+  release: 46
+  mergedPR: 217
+  openPR: 3
+  closedIssue: 117
+  openIssue: 1
+  commit: 326
+---
+path: /home/runner/.x-repo/github.com/haris-musa/excel-mcp-server
+collectedAt: 2026-12-26T05:46:55Z
+loc:
+  Json:
+    code: 129707
+    comments: 0
+    blanks: 0
+    files: 6
+  Python:
+    code: 64024
+    comments: 598
+    blanks: 10726
+    files: 387
+  Html:
+    code: 299
+    comments: 0
+    blanks: 11
+    files: 1
+  Toml:
+    code: 91
+    comments: 1
+    blanks: 9
+    files: 1
+  Dockerfile:
+    code: 11
+    comments: 0
+    blanks: 4
+    files: 1
+  Xml:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 7
+  Svg:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 6
+  Markdown:
+    code: 0
+    comments: 2681
+    blanks: 585
+    files: 8
+total:
+  code: 194584
+  comments: 3280
+  blanks: 11335
+  files: 417
+---
+
+---
