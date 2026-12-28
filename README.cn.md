@@ -14,12 +14,12 @@ x install excel-mcp-server
 
 ## 代码洞察
 
-合计: **194,713** 行代码（覆盖前 5 种语言、共 **398** 个文件）。
+合计: **195,402** 行代码（覆盖前 5 种语言、共 **402** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 129,707 | 0 | 0 | 6 |
-| Python | 64,592 | 607 | 10,860 | 389 |
+| Python | 65,281 | 619 | 11,010 | 393 |
 | Html | 299 | 0 | 11 | 1 |
 | Toml | 91 | 1 | 9 | 1 |
 | Dockerfile | 11 | 0 | 4 | 1 |
@@ -32,37 +32,37 @@ x install excel-mcp-server
 
 ## 发布
 
-- **最新版本**: `v2.6.1` (2026-12-26)
-- **最近提交**: 2026-12-26
+- **最新版本**: `v2.6.2` (2026-12-27)
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 4,443 · **Fork**: 528 · **开放 issue**: 121 · **贡献者**: 32
+- **Star**: 4,445 · **Fork**: 530 · **开放 issue**: 122 · **贡献者**: 35
 
 ## 累计统计
 
-- **发布数**: 48 · **已合并 PR**: 224 · **开放 PR**: 3 · **已关闭 issue**: 121 · **开放 issue**: 0 · **提交数**: 335
+- **发布数**: 49 · **已合并 PR**: 229 · **开放 PR**: 2 · **已关闭 issue**: 121 · **开放 issue**: 1 · **提交数**: 343
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 15 | 83 | 3 | 29 | 0 | 82 |
-| last60d | 2026-10-28 | 30 | 126 | 3 | 36 | 0 | 139 |
-| 90d | 2026-09-28 | 40 | 181 | 3 | 41 | 0 | 281 |
-| last180d | 2026-06-30 | 40 | 186 | 3 | 49 | 0 | 289 |
-| 360d | 2026-01-01 | 41 | 187 | 3 | 63 | 0 | 291 |
-| last720d | 2025-01-06 | 48 | 224 | 3 | 121 | 0 | 335 |
+| 30d | 2026-11-28 | 16 | 88 | 2 | 29 | 1 | 90 |
+| last60d | 2026-10-29 | 31 | 130 | 2 | 36 | 1 | 147 |
+| 90d | 2026-09-29 | 38 | 186 | 2 | 41 | 1 | 289 |
+| last180d | 2026-07-01 | 41 | 191 | 2 | 48 | 1 | 297 |
+| 360d | 2026-01-02 | 42 | 192 | 2 | 63 | 1 | 299 |
+| last720d | 2025-01-07 | 49 | 229 | 2 | 121 | 1 | 343 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [excel-mcp-server-2.6.1.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.1/excel-mcp-server-2.6.1.mcpb) | 696.9 KiB | `other` |
-| [excel-mcp-server.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.1/excel-mcp-server.mcpb) | 696.9 KiB | `other` |
-| [excel_mcp_server-2.6.1-py3-none-any.whl](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.1/excel_mcp_server-2.6.1-py3-none-any.whl) | 552.9 KiB | `other` |
-| [excel_mcp_server-2.6.1.tar.gz](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.1/excel_mcp_server-2.6.1.tar.gz) | 449.6 KiB | `native/unknown` |
+| [excel-mcp-server-2.6.2.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.2/excel-mcp-server-2.6.2.mcpb) | 702.4 KiB | `other` |
+| [excel-mcp-server.mcpb](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.2/excel-mcp-server.mcpb) | 702.4 KiB | `other` |
+| [excel_mcp_server-2.6.2-py3-none-any.whl](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.2/excel_mcp_server-2.6.2-py3-none-any.whl) | 557.6 KiB | `other` |
+| [excel_mcp_server-2.6.2.tar.gz](https://github.com/haris-musa/excel-mcp-server/releases/download/v2.6.2/excel_mcp_server-2.6.2.tar.gz) | 453.1 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ excel-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:38:49Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:12:10Z._
